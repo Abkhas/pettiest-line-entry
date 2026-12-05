@@ -15,3 +15,5 @@ if __name__ == "__main__":
 
 # The fridge nags about the milk, orders more milk, then nags about ordering.
 # One program, one petty act — the line above is the whole entry.
+# It scolds me for letting milk go bad, buys a fresh carton on its own, then scolds me again for the growing pile in the door.
+# The appliance does the shopping and the shaming, all in one petty little cycle.
