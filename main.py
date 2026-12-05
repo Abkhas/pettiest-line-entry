@@ -12,3 +12,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# The fridge nags about the milk, orders more milk, then nags about ordering.
+# One program, one petty act — the line above is the whole entry.
